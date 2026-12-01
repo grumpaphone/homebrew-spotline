@@ -1,6 +1,6 @@
 cask "spotline" do
-  version "0.3.37"
-  sha256 "c86143c4f4f9ff88229dcc988d98f2a095f29290c492ed6b4d4dbd41eea1a78e"
+  version "0.3.38"
+  sha256 "21c4ed16f087b024aa1f9945cd2ef021b32fac8bd4c282467977fcdb26856704"
 
   url "https://pub-b6b0f0b9be184a8ba1bd3ee72524b767.r2.dev/Spotline-#{version}.dmg"
   name "Spotline"
