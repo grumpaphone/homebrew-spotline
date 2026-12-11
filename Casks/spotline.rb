@@ -1,13 +1,13 @@
 cask "spotline" do
-  version "0.3.45"
-  sha256 "ecb0ade85f28f234906616e5a91e649ce6876a17b2c63560f9ba6cbd5cf179fa"
+  version "0.3.46"
+  sha256 "784b0595d66e0e9cb900f2d1be43bc88e64d96c0cc4197d2286a3fab7821baa3"
 
-  url "https://pub-b6b0f0b9be184a8ba1bd3ee72524b767.r2.dev/Spotline-#{version}.dmg"
+  url "https://updates.spotlineaudio.com/Spotline-#{version}.dmg"
   name "Spotline"
   desc "Audio library, local transcription, and Pro Tools spotting for audio post"
 
   livecheck do
-    url "https://pub-b6b0f0b9be184a8ba1bd3ee72524b767.r2.dev/appcast.xml"
+    url "https://updates.spotlineaudio.com/appcast.xml"
     # Bare `strategy :sparkle` yields "shortVersion,buildVersion" (e.g.
     # "0.1.0,1"), which never equals this cask's "0.1.0" — so `brew livecheck`
     # reports an update on every run, forever. Take the short version alone;
