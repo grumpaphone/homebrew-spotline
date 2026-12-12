@@ -1,6 +1,6 @@
 cask "spotline" do
-  version "0.3.46"
-  sha256 "784b0595d66e0e9cb900f2d1be43bc88e64d96c0cc4197d2286a3fab7821baa3"
+  version "0.3.47"
+  sha256 "2df175c56d723ff95569cbfec85f23bef936c3c15cb9dcb0b09e3dec598ca388"
 
   url "https://updates.spotlineaudio.com/Spotline-#{version}.dmg"
   name "Spotline"
